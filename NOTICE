@@ -1,0 +1,13 @@
+Jellyfin (DomHouse)
+Copyright 2026 Salvatore Lentini - DomHouse.it
+
+Questo progetto deriva dall'integrazione "jellyfin" di Home Assistant Core
+(versione 2026.11.3, https://github.com/home-assistant/core), distribuita con
+licenza Apache 2.0. Autori originali: i contributori di Home Assistant.
+
+File modificati rispetto all'originale:
+- __init__.py, const.py, coordinator.py, entity.py, media_player.py, remote.py:
+  entità legate al nome del dispositivo invece che alla sessione, comandi inviati
+  alla sessione attuale, pulizia iniziale delle vecchie entità
+- manifest.json: nome, versione e collegamenti
+- translations/: aggiunte al posto di strings.json
