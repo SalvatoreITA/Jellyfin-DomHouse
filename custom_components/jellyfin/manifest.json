@@ -1,0 +1,22 @@
+{
+  "domain": "jellyfin",
+  "name": "Jellyfin (DomHouse)",
+  "codeowners": [
+    "@SalvatoreITA"
+  ],
+  "config_flow": true,
+  "connectivity": [
+    "network"
+  ],
+  "documentation": "https://github.com/SalvatoreITA/Jellyfin-DomHouse",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/SalvatoreITA/Jellyfin-DomHouse/issues",
+  "loggers": [
+    "jellyfin_apiclient_python"
+  ],
+  "requirements": [
+    "jellyfin-apiclient-python==1.19.0"
+  ],
+  "version": "1.1.1"
+}
