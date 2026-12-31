@@ -1,0 +1,65 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "L'account è già configurato",
+      "unique_id_mismatch": "Le credenziali Jellyfin non corrispondono all'account configurato"
+    },
+    "error": {
+      "cannot_connect": "Impossibile connettersi",
+      "invalid_auth": "Autenticazione non valida",
+      "unknown": "Errore imprevisto"
+    },
+    "step": {
+      "reauth_confirm": {
+        "data": {
+          "password": "Password"
+        },
+        "description": "L'integrazione Jellyfin deve autenticare di nuovo il tuo account",
+        "title": "Autenticazione scaduta per {name}"
+      },
+      "reconfigure": {
+        "data": {
+          "password": "Password",
+          "url": "URL",
+          "username": "Nome utente"
+        }
+      },
+      "user": {
+        "data": {
+          "password": "Password",
+          "url": "URL",
+          "username": "Nome utente"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "watching": {
+        "name": "Client attivi",
+        "unit_of_measurement": "client"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "audio_codec": "Codec audio"
+        }
+      }
+    }
+  },
+  "services": {
+    "play_media_shuffle": {
+      "description": "Avvia la riproduzione casuale del media scelto. Sostituisce la coda attuale.",
+      "fields": {
+        "media": {
+          "description": "Il media da riprodurre.",
+          "name": "Media"
+        }
+      },
+      "name": "Riproduci in ordine casuale"
+    }
+  }
+}
